@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-05T00:17Z",
+ "generated": "2026-12-05T23:30Z",
  "cities": {
   "seattle": {
    "name": "Seattle, WA",
@@ -19,7 +19,7 @@
     },
     {
      "time": "22:00",
-     "p_clear": 0.02,
+     "p_clear": 0.01,
      "app_cloud_cover": 100
     },
     {
@@ -49,7 +49,7 @@
     },
     {
      "time": "04:00",
-     "p_clear": 0.02,
+     "p_clear": 0.01,
      "app_cloud_cover": 100
     }
    ],
@@ -76,7 +76,7 @@
     },
     {
      "time": "21:00",
-     "p_clear": 0.03,
+     "p_clear": 0.02,
      "app_cloud_cover": 100
     },
     {
@@ -91,7 +91,7 @@
     },
     {
      "time": "00:00",
-     "p_clear": 0.03,
+     "p_clear": 0.02,
      "app_cloud_cover": 100
     },
     {
@@ -106,7 +106,7 @@
     },
     {
      "time": "03:00",
-     "p_clear": 0.02,
+     "p_clear": 0.03,
      "app_cloud_cover": 100
     },
     {
@@ -215,7 +215,7 @@
     },
     {
      "time": "00:00",
-     "p_clear": 0.01,
+     "p_clear": 0.0,
      "app_cloud_cover": 100
     },
     {
@@ -235,7 +235,7 @@
     },
     {
      "time": "04:00",
-     "p_clear": 0.01,
+     "p_clear": 0.0,
      "app_cloud_cover": 100
     }
    ],
@@ -257,47 +257,47 @@
    "hours": [
     {
      "time": "20:00",
-     "p_clear": 0.03,
+     "p_clear": 0.0,
      "app_cloud_cover": 100
     },
     {
      "time": "21:00",
-     "p_clear": 0.02,
+     "p_clear": 0.0,
      "app_cloud_cover": 100
     },
     {
      "time": "22:00",
-     "p_clear": 0.02,
-     "app_cloud_cover": 76
+     "p_clear": 0.0,
+     "app_cloud_cover": 100
     },
     {
      "time": "23:00",
-     "p_clear": 0.04,
-     "app_cloud_cover": 74
+     "p_clear": 0.0,
+     "app_cloud_cover": 100
     },
     {
      "time": "00:00",
-     "p_clear": 0.03,
-     "app_cloud_cover": 88
+     "p_clear": 0.0,
+     "app_cloud_cover": 100
     },
     {
      "time": "01:00",
-     "p_clear": 0.01,
+     "p_clear": 0.0,
      "app_cloud_cover": 100
     },
     {
      "time": "02:00",
-     "p_clear": 0.01,
+     "p_clear": 0.0,
      "app_cloud_cover": 100
     },
     {
      "time": "03:00",
-     "p_clear": 0.01,
+     "p_clear": 0.0,
      "app_cloud_cover": 100
     },
     {
      "time": "04:00",
-     "p_clear": 0.01,
+     "p_clear": 0.0,
      "app_cloud_cover": 100
     }
    ],
@@ -319,52 +319,52 @@
    "hours": [
     {
      "time": "20:00",
-     "p_clear": 0.39,
+     "p_clear": 0.28,
      "app_cloud_cover": 100
     },
     {
      "time": "21:00",
-     "p_clear": 0.36,
+     "p_clear": 0.28,
      "app_cloud_cover": 100
     },
     {
      "time": "22:00",
-     "p_clear": 0.38,
+     "p_clear": 0.27,
      "app_cloud_cover": 81
     },
     {
      "time": "23:00",
-     "p_clear": 0.42,
+     "p_clear": 0.34,
      "app_cloud_cover": 25
     },
     {
      "time": "00:00",
-     "p_clear": 0.34,
-     "app_cloud_cover": 15
+     "p_clear": 0.26,
+     "app_cloud_cover": 96
     },
     {
      "time": "01:00",
-     "p_clear": 0.29,
+     "p_clear": 0.26,
      "app_cloud_cover": 100
     },
     {
      "time": "02:00",
-     "p_clear": 0.29,
-     "app_cloud_cover": 62
+     "p_clear": 0.24,
+     "app_cloud_cover": 49
     },
     {
      "time": "03:00",
-     "p_clear": 0.28,
-     "app_cloud_cover": 21
+     "p_clear": 0.27,
+     "app_cloud_cover": 16
     },
     {
      "time": "04:00",
-     "p_clear": 0.24,
-     "app_cloud_cover": 51
+     "p_clear": 0.21,
+     "app_cloud_cover": 79
     }
    ],
    "window": null,
-   "app_clear_hours": 3,
+   "app_clear_hours": 2,
    "moon": {
     "illumination": 9,
     "altitude_9pm": -58,
