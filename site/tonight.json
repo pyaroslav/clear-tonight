@@ -1,20 +1,20 @@
 {
- "generated": "2026-12-05T23:30Z",
+ "generated": "2026-12-06T23:40Z",
  "cities": {
   "seattle": {
    "name": "Seattle, WA",
    "lat": 47.61,
    "lon": -122.33,
-   "night": "2026-12-05",
+   "night": "2026-12-06",
    "hours": [
     {
      "time": "20:00",
      "p_clear": 0.01,
-     "app_cloud_cover": 100
+     "app_cloud_cover": 78
     },
     {
      "time": "21:00",
-     "p_clear": 0.01,
+     "p_clear": 0.0,
      "app_cloud_cover": 100
     },
     {
@@ -24,121 +24,121 @@
     },
     {
      "time": "23:00",
-     "p_clear": 0.01,
+     "p_clear": 0.0,
      "app_cloud_cover": 100
     },
     {
      "time": "00:00",
-     "p_clear": 0.01,
+     "p_clear": 0.0,
      "app_cloud_cover": 100
     },
     {
      "time": "01:00",
-     "p_clear": 0.01,
+     "p_clear": 0.0,
      "app_cloud_cover": 100
     },
     {
      "time": "02:00",
-     "p_clear": 0.01,
+     "p_clear": 0.0,
      "app_cloud_cover": 100
     },
     {
      "time": "03:00",
-     "p_clear": 0.02,
+     "p_clear": 0.0,
      "app_cloud_cover": 100
     },
     {
      "time": "04:00",
-     "p_clear": 0.01,
+     "p_clear": 0.0,
      "app_cloud_cover": 100
     }
    ],
    "window": null,
    "app_clear_hours": 0,
    "moon": {
-    "illumination": 8,
-    "altitude_9pm": -62,
-    "rise": "05:44",
-    "set": "14:26"
+    "illumination": 3,
+    "altitude_9pm": -61,
+    "rise": "06:53",
+    "set": "14:58"
    },
-   "trained_on_nights": 1033
+   "trained_on_nights": 1034
   },
   "minneapolis": {
    "name": "Minneapolis, MN",
    "lat": 44.98,
    "lon": -93.27,
-   "night": "2026-12-05",
+   "night": "2026-12-06",
    "hours": [
     {
      "time": "20:00",
-     "p_clear": 0.02,
+     "p_clear": 0.14,
      "app_cloud_cover": 100
     },
     {
      "time": "21:00",
-     "p_clear": 0.02,
+     "p_clear": 0.14,
      "app_cloud_cover": 100
     },
     {
      "time": "22:00",
-     "p_clear": 0.02,
-     "app_cloud_cover": 100
+     "p_clear": 0.23,
+     "app_cloud_cover": 64
     },
     {
      "time": "23:00",
-     "p_clear": 0.02,
-     "app_cloud_cover": 100
+     "p_clear": 0.26,
+     "app_cloud_cover": 44
     },
     {
      "time": "00:00",
-     "p_clear": 0.02,
+     "p_clear": 0.18,
      "app_cloud_cover": 100
     },
     {
      "time": "01:00",
-     "p_clear": 0.03,
+     "p_clear": 0.21,
      "app_cloud_cover": 100
     },
     {
      "time": "02:00",
-     "p_clear": 0.03,
-     "app_cloud_cover": 100
+     "p_clear": 0.31,
+     "app_cloud_cover": 42
     },
     {
      "time": "03:00",
-     "p_clear": 0.03,
+     "p_clear": 0.19,
      "app_cloud_cover": 100
     },
     {
      "time": "04:00",
-     "p_clear": 0.03,
+     "p_clear": 0.2,
      "app_cloud_cover": 100
     }
    ],
    "window": null,
    "app_clear_hours": 0,
    "moon": {
-    "illumination": 8,
-    "altitude_9pm": -64,
-    "rise": "05:32",
-    "set": "14:38"
+    "illumination": 4,
+    "altitude_9pm": -62,
+    "rise": "06:39",
+    "set": "15:11"
    },
-   "trained_on_nights": 1033
+   "trained_on_nights": 1034
   },
   "chicago": {
    "name": "Chicago, IL",
    "lat": 41.88,
    "lon": -87.63,
-   "night": "2026-12-05",
+   "night": "2026-12-06",
    "hours": [
     {
      "time": "20:00",
-     "p_clear": 0.01,
+     "p_clear": 0.0,
      "app_cloud_cover": 100
     },
     {
      "time": "21:00",
-     "p_clear": 0.01,
+     "p_clear": 0.0,
      "app_cloud_cover": 100
     },
     {
@@ -168,210 +168,215 @@
     },
     {
      "time": "03:00",
-     "p_clear": 0.01,
+     "p_clear": 0.25,
      "app_cloud_cover": 100
     },
     {
      "time": "04:00",
-     "p_clear": 0.01,
+     "p_clear": 0.43,
      "app_cloud_cover": 100
     }
    ],
    "window": null,
    "app_clear_hours": 0,
    "moon": {
-    "illumination": 8,
-    "altitude_9pm": -68,
-    "rise": "04:58",
-    "set": "14:26"
+    "illumination": 4,
+    "altitude_9pm": -67,
+    "rise": "06:03",
+    "set": "15:01"
    },
-   "trained_on_nights": 1033
+   "trained_on_nights": 1034
   },
   "denver": {
    "name": "Denver, CO",
    "lat": 39.74,
    "lon": -104.99,
-   "night": "2026-12-05",
+   "night": "2026-12-06",
    "hours": [
     {
      "time": "20:00",
-     "p_clear": 0.01,
-     "app_cloud_cover": 100
+     "p_clear": 0.11,
+     "app_cloud_cover": 72
     },
     {
      "time": "21:00",
-     "p_clear": 0.01,
-     "app_cloud_cover": 100
+     "p_clear": 0.12,
+     "app_cloud_cover": 35
     },
     {
      "time": "22:00",
-     "p_clear": 0.01,
-     "app_cloud_cover": 100
+     "p_clear": 0.1,
+     "app_cloud_cover": 73
     },
     {
      "time": "23:00",
-     "p_clear": 0.01,
+     "p_clear": 0.06,
      "app_cloud_cover": 100
     },
     {
      "time": "00:00",
-     "p_clear": 0.0,
+     "p_clear": 0.11,
      "app_cloud_cover": 100
     },
     {
      "time": "01:00",
-     "p_clear": 0.01,
+     "p_clear": 0.08,
      "app_cloud_cover": 100
     },
     {
      "time": "02:00",
-     "p_clear": 0.01,
+     "p_clear": 0.08,
      "app_cloud_cover": 100
     },
     {
      "time": "03:00",
-     "p_clear": 0.01,
+     "p_clear": 0.08,
      "app_cloud_cover": 100
     },
     {
      "time": "04:00",
-     "p_clear": 0.0,
+     "p_clear": 0.08,
      "app_cloud_cover": 100
     }
    ],
    "window": null,
    "app_clear_hours": 0,
    "moon": {
-    "illumination": 8,
-    "altitude_9pm": -70,
-    "rise": "05:04",
-    "set": "14:44"
+    "illumination": 3,
+    "altitude_9pm": -67,
+    "rise": "06:07",
+    "set": "15:20"
    },
-   "trained_on_nights": 1033
+   "trained_on_nights": 1034
   },
   "austin": {
    "name": "Austin, TX",
    "lat": 30.27,
    "lon": -97.74,
-   "night": "2026-12-05",
+   "night": "2026-12-06",
    "hours": [
     {
      "time": "20:00",
-     "p_clear": 0.0,
+     "p_clear": 0.92,
+     "app_cloud_cover": 0
+    },
+    {
+     "time": "21:00",
+     "p_clear": 0.91,
+     "app_cloud_cover": 1
+    },
+    {
+     "time": "22:00",
+     "p_clear": 0.91,
+     "app_cloud_cover": 2
+    },
+    {
+     "time": "23:00",
+     "p_clear": 0.91,
+     "app_cloud_cover": 4
+    },
+    {
+     "time": "00:00",
+     "p_clear": 0.92,
+     "app_cloud_cover": 4
+    },
+    {
+     "time": "01:00",
+     "p_clear": 0.91,
+     "app_cloud_cover": 10
+    },
+    {
+     "time": "02:00",
+     "p_clear": 0.91,
+     "app_cloud_cover": 20
+    },
+    {
+     "time": "03:00",
+     "p_clear": 0.91,
+     "app_cloud_cover": 9
+    },
+    {
+     "time": "04:00",
+     "p_clear": 0.91,
+     "app_cloud_cover": 10
+    }
+   ],
+   "window": {
+    "start": "20:00",
+    "end": "05:00",
+    "hours": 9,
+    "p_mean": 0.91
+   },
+   "app_clear_hours": 9,
+   "moon": {
+    "illumination": 4,
+    "altitude_9pm": -66,
+    "rise": "06:08",
+    "set": "16:21"
+   },
+   "trained_on_nights": 1034
+  },
+  "london": {
+   "name": "London, UK",
+   "lat": 51.51,
+   "lon": -0.13,
+   "night": "2026-12-06",
+   "hours": [
+    {
+     "time": "20:00",
+     "p_clear": 0.02,
      "app_cloud_cover": 100
     },
     {
      "time": "21:00",
-     "p_clear": 0.0,
+     "p_clear": 0.02,
      "app_cloud_cover": 100
     },
     {
      "time": "22:00",
-     "p_clear": 0.0,
+     "p_clear": 0.03,
      "app_cloud_cover": 100
     },
     {
      "time": "23:00",
-     "p_clear": 0.0,
+     "p_clear": 0.03,
      "app_cloud_cover": 100
     },
     {
      "time": "00:00",
-     "p_clear": 0.0,
+     "p_clear": 0.03,
      "app_cloud_cover": 100
     },
     {
      "time": "01:00",
-     "p_clear": 0.0,
+     "p_clear": 0.03,
      "app_cloud_cover": 100
     },
     {
      "time": "02:00",
-     "p_clear": 0.0,
+     "p_clear": 0.03,
      "app_cloud_cover": 100
     },
     {
      "time": "03:00",
-     "p_clear": 0.0,
+     "p_clear": 0.04,
      "app_cloud_cover": 100
     },
     {
      "time": "04:00",
-     "p_clear": 0.0,
+     "p_clear": 0.05,
      "app_cloud_cover": 100
     }
    ],
    "window": null,
    "app_clear_hours": 0,
    "moon": {
-    "illumination": 8,
-    "altitude_9pm": -73,
-    "rise": "05:09",
-    "set": "15:40"
+    "illumination": 5,
+    "altitude_9pm": -59,
+    "rise": "06:41",
+    "set": "14:16"
    },
-   "trained_on_nights": 1033
-  },
-  "london": {
-   "name": "London, UK",
-   "lat": 51.51,
-   "lon": -0.13,
-   "night": "2026-12-05",
-   "hours": [
-    {
-     "time": "20:00",
-     "p_clear": 0.28,
-     "app_cloud_cover": 100
-    },
-    {
-     "time": "21:00",
-     "p_clear": 0.28,
-     "app_cloud_cover": 100
-    },
-    {
-     "time": "22:00",
-     "p_clear": 0.27,
-     "app_cloud_cover": 81
-    },
-    {
-     "time": "23:00",
-     "p_clear": 0.34,
-     "app_cloud_cover": 25
-    },
-    {
-     "time": "00:00",
-     "p_clear": 0.26,
-     "app_cloud_cover": 96
-    },
-    {
-     "time": "01:00",
-     "p_clear": 0.26,
-     "app_cloud_cover": 100
-    },
-    {
-     "time": "02:00",
-     "p_clear": 0.24,
-     "app_cloud_cover": 49
-    },
-    {
-     "time": "03:00",
-     "p_clear": 0.27,
-     "app_cloud_cover": 16
-    },
-    {
-     "time": "04:00",
-     "p_clear": 0.21,
-     "app_cloud_cover": 79
-    }
-   ],
-   "window": null,
-   "app_clear_hours": 2,
-   "moon": {
-    "illumination": 9,
-    "altitude_9pm": -58,
-    "rise": "05:27",
-    "set": "13:50"
-   },
-   "trained_on_nights": 1033
+   "trained_on_nights": 1034
   }
  }
 }
