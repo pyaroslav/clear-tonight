@@ -1,129 +1,134 @@
 {
- "generated": "2026-12-23T22:19Z",
+ "generated": "2026-12-24T22:15Z",
  "cities": {
   "seattle": {
    "name": "Seattle, WA",
    "lat": 47.61,
    "lon": -122.33,
-   "night": "2026-12-23",
+   "night": "2026-12-24",
    "hours": [
     {
      "time": "20:00",
-     "p_clear": 0.0,
+     "p_clear": 0.04,
      "app_cloud_cover": 100
     },
     {
      "time": "21:00",
-     "p_clear": 0.0,
+     "p_clear": 0.02,
      "app_cloud_cover": 100
     },
     {
      "time": "22:00",
-     "p_clear": 0.0,
-     "app_cloud_cover": 100
+     "p_clear": 0.04,
+     "app_cloud_cover": 94
     },
     {
      "time": "23:00",
-     "p_clear": 0.01,
-     "app_cloud_cover": 100
+     "p_clear": 0.05,
+     "app_cloud_cover": 58
     },
     {
      "time": "00:00",
-     "p_clear": 0.01,
+     "p_clear": 0.02,
      "app_cloud_cover": 100
     },
     {
      "time": "01:00",
-     "p_clear": 0.01,
-     "app_cloud_cover": 100
+     "p_clear": 0.05,
+     "app_cloud_cover": 60
     },
     {
      "time": "02:00",
-     "p_clear": 0.01,
-     "app_cloud_cover": 100
+     "p_clear": 0.03,
+     "app_cloud_cover": 82
     },
     {
      "time": "03:00",
-     "p_clear": 0.01,
+     "p_clear": 0.02,
      "app_cloud_cover": 100
     },
     {
      "time": "04:00",
-     "p_clear": 0.01,
+     "p_clear": 0.02,
      "app_cloud_cover": 100
     }
    ],
    "window": null,
    "app_clear_hours": 0,
    "moon": {
-    "illumination": 100,
-    "altitude_9pm": 46,
-    "rise": "17:08",
-    "set": "08:59"
+    "illumination": 98,
+    "altitude_9pm": 33,
+    "rise": "18:36",
+    "set": "09:41"
    },
-   "trained_on_nights": 1051
+   "trained_on_nights": 1052
   },
   "minneapolis": {
    "name": "Minneapolis, MN",
    "lat": 44.98,
    "lon": -93.27,
-   "night": "2026-12-23",
+   "night": "2026-12-24",
    "hours": [
     {
      "time": "20:00",
-     "p_clear": 0.01,
+     "p_clear": 0.29,
      "app_cloud_cover": 100
     },
     {
      "time": "21:00",
-     "p_clear": 0.01,
+     "p_clear": 0.3,
      "app_cloud_cover": 100
     },
     {
      "time": "22:00",
-     "p_clear": 0.01,
+     "p_clear": 0.29,
      "app_cloud_cover": 100
     },
     {
      "time": "23:00",
-     "p_clear": 0.01,
+     "p_clear": 0.33,
      "app_cloud_cover": 100
     },
     {
      "time": "00:00",
-     "p_clear": 0.01,
+     "p_clear": 0.45,
      "app_cloud_cover": 100
     },
     {
      "time": "01:00",
-     "p_clear": 0.01,
+     "p_clear": 0.56,
      "app_cloud_cover": 100
     },
     {
      "time": "02:00",
-     "p_clear": 0.01,
+     "p_clear": 0.51,
      "app_cloud_cover": 100
     },
     {
      "time": "03:00",
-     "p_clear": 0.01,
+     "p_clear": 0.4,
      "app_cloud_cover": 100
     },
     {
      "time": "04:00",
-     "p_clear": 0.01,
-     "app_cloud_cover": 100
+     "p_clear": 0.64,
+     "app_cloud_cover": 58
     }
    ],
-   "window": null,
+   "window": {
+    "start": "01:00",
+    "end": "03:00",
+    "hours": 2,
+    "p_mean": 0.54
+   },
    "app_clear_hours": 0,
    "moon": {
-    "illumination": 100,
-    "altitude_9pm": 47,
-    "rise": "17:18",
-    "set": "08:46"
+    "illumination": 98,
+    "altitude_9pm": 34,
+    "rise": "18:43",
+    "set": "09:31"
    },
-   "trained_on_nights": 1051
+   "trained_on_nights": 1052
   },
   "chicago": {
    "name": "Chicago, IL",
@@ -185,7 +190,8 @@
     "rise": "17:07",
     "set": "08:09"
    },
-   "trained_on_nights": 1051
+   "trained_on_nights": 1051,
+   "stale": true
   },
   "denver": {
    "name": "Denver, CO",
@@ -252,7 +258,8 @@
     "rise": "17:29",
     "set": "08:12"
    },
-   "trained_on_nights": 1051
+   "trained_on_nights": 1051,
+   "stale": true
   },
   "austin": {
    "name": "Austin, TX",
@@ -319,7 +326,8 @@
     "rise": "18:28",
     "set": "08:11"
    },
-   "trained_on_nights": 1051
+   "trained_on_nights": 1051,
+   "stale": true
   },
   "london": {
    "name": "London, UK",
@@ -381,7 +389,8 @@
     "rise": "16:07",
     "set": "08:57"
    },
-   "trained_on_nights": 1051
+   "trained_on_nights": 1051,
+   "stale": true
   }
  }
 }
